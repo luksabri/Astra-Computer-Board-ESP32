@@ -52,8 +52,8 @@ https://github.com/luksabri/Astra-Trip-Computer-React-Native-ESP32-
 ```cpp
 const int NUMERO_BICOS = 4;                 // Número de cilindros/bicos
 const float VAZAO_BICO_ML_MS = 0.0035;      // Vazão individual (mL/ms)
-const float PULSOS_VSS_POR_METRO = 8.0;     // Razão de pulsos/metro do VSS
-const float CAPACIDADE_TANQUE_LITROS = 57.0;// Capacidade máxima do tanque
+const float PULSOS_VSS_POR_METRO = 16,95;     // Razão de pulsos/metro do VSS
+const float CAPACIDADE_TANQUE_LITROS = 52.0;// Capacidade máxima do tanque
 ```
 
 ---
